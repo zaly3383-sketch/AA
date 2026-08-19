@@ -3,4 +3,7 @@
 // Follow exercises.md step by step.
 
 console.log("Hello, Git!");
-console.log("Bee");
+console.log("Beell");
+function saygoodbye(){
+    console.log(goodbye)
+}
